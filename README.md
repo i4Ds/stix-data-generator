@@ -11,16 +11,20 @@ $ python generate_ds.py -p=out_data -s=40000 -t=test -n=13
 ```
 13 was the chosen seed for the test set, other choices for this project include `validation data -> 4, training data -> 33`.
 
+![Sim](images/sim_vs_stx.png)
+
 # Citation
 
- If this repository proves useful for your research, please cite below work in which the synthetic data generated via this repository was used.
+ If this repository proves useful for your research, please cite below work in which the synthetic data generated via this repository was introduced.
 
  ```
  @article{SelcukSimsek2025,
   author    = {Selcuk-Simsek, Merve and Massa, Paolo and Xiao, Hualin and Krucker, S{\"a}m and Csillaghy, Andr{\'e}},
   title     = {Fourier convolutional decoder: reconstructing solar flare images via deep learning},
   journal   = {Neural Computing and Applications},
+  pages     = {1--32},
   year      = {2025},
+  publisher = {Springer}
   doi       = {10.1007/s00521-025-11283-6},
   url       = {https://doi.org/10.1007/s00521-025-11283-6}
 }
